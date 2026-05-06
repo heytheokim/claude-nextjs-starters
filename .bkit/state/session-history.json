@@ -1,0 +1,18 @@
+[
+  {
+    "sessionId": "f5a729ab-9a86-459d-ad9f-b9581133f883",
+    "reason": "prompt_input_exit",
+    "endedAt": "2026-05-06T20:30:21.173Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "fe134d31-8fc2-44cc-963c-36d57006c23c",
+    "reason": "user_close",
+    "endedAt": "2026-05-06T20:34:11.189Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  }
+]
